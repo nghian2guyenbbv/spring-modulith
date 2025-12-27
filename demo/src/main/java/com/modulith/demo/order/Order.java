@@ -10,6 +10,6 @@ import lombok.Setter;
 public class Order {
   private String orderNumber;
   private Double total;
-  //private Price price;
+  private Price price;
   private Product product;
 }
