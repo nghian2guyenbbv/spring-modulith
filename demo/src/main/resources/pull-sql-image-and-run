@@ -1,0 +1,17 @@
+docker pull mcr.microsoft.com/mssql/server:2022-latest
+
+
+docker run -e "ACCEPT_EULA=Y" \
+           -e "MSSQL_SA_PASSWORD=#Shinhan@8" \
+           -p 1433:1433 \
+           --name mssql \
+           -v mssql_data:/var/opt/mssql \
+           -d mcr.microsoft.com/mssql/server:2022-latest
+
+-- create table
+create table users (
+ID int identity(1,1) primary key,
+name varchar(255),
+user_name varchar(100),
+crated_at datetime2 default SYSDATETIME()
+);

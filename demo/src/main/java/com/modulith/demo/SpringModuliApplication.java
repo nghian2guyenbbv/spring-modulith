@@ -1,13 +1,18 @@
 package com.modulith.demo;
 
+import com.modulith.demo.order.internal.OrderService;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.ApplicationContext;
 
 @SpringBootApplication
 public class SpringModuliApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(SpringModuliApplication.class, args);
+
+		ApplicationContext context = SpringApplication.run(SpringModuliApplication.class, args);
+		var orderService = context.getBean(OrderService.class);
+		orderService.completeOrderAndSendEmail();
 	}
 
 }
