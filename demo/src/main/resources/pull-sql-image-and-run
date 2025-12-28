@@ -15,3 +15,19 @@ name varchar(255),
 user_name varchar(100),
 crated_at datetime2 default SYSDATETIME()
 );
+
+-- CREATE TABLE event_publication (
+       id UNIQUEIDENTIFIER NOT NULL PRIMARY KEY,
+       publication_date DATETIME2 NOT NULL,
+       completion_date DATETIME2 NULL,
+       last_resubmission_date DATETIME2 NULL,
+       completion_attempts INT NOT NULL,
+       event_type NVARCHAR(512) NOT NULL,
+       serialized_event NVARCHAR(MAX) NOT NULL,
+       listener_id NVARCHAR(512) NOT NULL,
+       status NVARCHAR(50) NOT NULL
+   );
+
+-- Difference TransactionalEventListener AND EventListener ?
+-- TransactionalEventListener in Spring framework
+and In Spring modulith (in-memory and event_publication in db) ?
