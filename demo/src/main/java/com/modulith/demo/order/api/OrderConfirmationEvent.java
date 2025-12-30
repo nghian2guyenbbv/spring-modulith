@@ -1,4 +1,4 @@
-package com.modulith.demo.order.event;
+package com.modulith.demo.order.api;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

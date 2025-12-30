@@ -1,12 +1,11 @@
-package com.modulith.demo.confirmation.listener;
+package com.modulith.demo.confirmation.api;
 
 import com.modulith.demo.confirmation.internal.EmailConfirmService;
-import com.modulith.demo.order.event.OrderConfirmationEvent;
+import com.modulith.demo.order.api.OrderConfirmationEvent;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.event.EventListener;
 import org.springframework.scheduling.annotation.Async;
 import org.springframework.stereotype.Service;
-import org.springframework.transaction.event.TransactionalEventListener;
 import org.springframework.util.Assert;
 
 @Service
