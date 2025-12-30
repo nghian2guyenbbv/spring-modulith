@@ -1,7 +1,6 @@
-package com.modulith.demo.order.internal;
+package com.modulith.demo.order.api;
 
-import com.modulith.demo.notification.internal.NotificationService;
-import com.modulith.demo.order.api.OrderConfirmationEvent;
+import com.modulith.demo.notification.NotificationService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Service;

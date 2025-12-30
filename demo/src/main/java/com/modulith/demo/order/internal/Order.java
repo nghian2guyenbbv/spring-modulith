@@ -1,4 +1,4 @@
-package com.modulith.demo.order;
+package com.modulith.demo.order.internal;
 
 import com.modulith.demo.product.Product;
 import com.modulith.demo.product.internal.Price;

@@ -1,4 +1,4 @@
-package com.modulith.demo.notification.internal;
+package com.modulith.demo.notification;
 
 public interface NotificationService {
   public String notificationSms();
