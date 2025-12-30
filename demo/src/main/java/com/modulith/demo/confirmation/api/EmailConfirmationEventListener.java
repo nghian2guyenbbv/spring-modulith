@@ -1,6 +1,5 @@
 package com.modulith.demo.confirmation.api;
 
-import com.modulith.demo.confirmation.internal.EmailConfirmService;
 import com.modulith.demo.order.api.OrderConfirmationEvent;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.event.EventListener;
