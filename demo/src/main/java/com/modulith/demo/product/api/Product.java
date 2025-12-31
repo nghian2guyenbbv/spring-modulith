@@ -1,4 +1,4 @@
-package com.modulith.demo.product;
+package com.modulith.demo.product.api;
 
 import com.modulith.demo.product.internal.Price;
 import lombok.Getter;

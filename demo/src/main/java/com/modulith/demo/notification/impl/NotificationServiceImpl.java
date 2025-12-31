@@ -1,6 +1,6 @@
 package com.modulith.demo.notification.impl;
 
-import com.modulith.demo.notification.NotificationService;
+import com.modulith.demo.notification.api.NotificationService;
 import org.springframework.stereotype.Service;
 
 @Service
